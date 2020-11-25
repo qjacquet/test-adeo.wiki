@@ -1,5 +1,3 @@
-# Backlog Overview
-
 ## Context
 Your job is to write a command-line interface in Node.js. 
 This program has to filter a list of elements containing a pattern.
